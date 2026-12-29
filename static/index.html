@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier Studio — Antigravity Workshop & Instagram Stüdyosu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand-header">
+        <div class="brand-mark" id="sidebarBrandMark">M</div>
+        <div>
+          <div class="brand-title" id="sidebarCafeName">Mongel Coffee</div>
+          <div class="brand-sub" id="sidebarCafeCity">Savored with Soul</div>
+        </div>
+      </div>
+
+      <div class="mode-banner live" id="modeBanner">
+        <span class="dot"></span>
+        <div>
+          <strong id="modeTitle">Antigravity Doğrudan Bağlı</strong>
+          <small id="modeSubtitle">API Anahtarsız • Canlı Web + Nano Banana</small>
+        </div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-btn active" data-view="dashboard">
+          <span class="nav-icon">✦</span>
+          <span>Atölye Brief & Ekip</span>
+        </button>
+        <button class="nav-btn" data-view="queue">
+          <span class="nav-icon">◫</span>
+          <span>Onay Kuyruğu</span>
+          <span class="nav-badge" id="pendingNavBadge">0</span>
+        </button>
+        <button class="nav-btn" data-view="calendar">
+          <span class="nav-icon">◷</span>
+          <span>Aylık Takvim &amp; QR</span>
+        </button>
+        <button class="nav-btn" data-view="assets">
+          <span class="nav-icon">❖</span>
+          <span>Marka Assetleri</span>
+          <span class="nav-badge" id="assetsNavBadge">0</span>
+        </button>
+        <button class="nav-btn" data-view="trends">
+          <span class="nav-icon">◎</span>
+          <span>Bölge & Pazar Analizi</span>
+        </button>
+        <button class="nav-btn" data-view="settings">
+          <span class="nav-icon">⚙</span>
+          <span>Kafe Profili</span>
+        </button>
+      </nav>
+
+      <div class="scheduler-card">
+        <div class="scheduler-card-head">
+          <span>Çalışma Modu</span>
+          <span class="pill">İsteğe Bağlı</span>
+        </div>
+        <div class="scheduler-next">Sadece siz istediğinizde</div>
+        <div class="scheduler-meta">%100 Antigravity • Harici API yok</div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1 class="page-title" id="pageTitle">Atölye Brief &amp; Antigravity Ekibi</h1>
+          <p class="page-subtitle" id="pageSubtitle">Ne zaman isterseniz aklınızdaki fikirleri girin; Antigravity çevrenizi araştırıp fiyat belirlesin, projenizi geliştirsin ve Instagram görsellerini üretsin.</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-secondary" id="quickSettingsBtn">Kafe Profili</button>
+          <button class="btn btn-primary" id="quickRunBtn">✦ Yeni Atölye Başlat</button>
+        </div>
+      </header>
+
+      <!-- VIEW 1: DASHBOARD -->
+      <section class="view active" id="view-dashboard">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Onay Bekleyen Paket</span>
+            <strong class="kpi-value accent-ochre" id="kpiPending">0</strong>
+            <span class="kpi-foot">İncelemenizi bekliyor</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Onaylanan Post</span>
+            <strong class="kpi-value accent-sage" id="kpiApproved">0</strong>
+            <span class="kpi-foot">HTML + ZIP indirmeye hazır</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Yayınlanan</span>
+            <strong class="kpi-value accent-terra" id="kpiPublished">0</strong>
+            <span class="kpi-foot">Instagram'a alınan atölyeler</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Tamamlanan Üretim</span>
+            <strong class="kpi-value" id="kpiRuns">0</strong>
+            <span class="kpi-foot">Antigravity ile üretilen seriler</span>
+          </div>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Yeni Workshop Brief'i Gönder</h2>
+                <p class="muted">Semtinizi ve aklınızdaki ham fikri yazın; tek tıkla Antigravity ekibiniz çalışsın.</p>
+              </div>
+            </div>
+            <div class="run-form">
+              <div class="form-row">
+                <label class="field">
+                  <span>Bulunduğunuz Bölge / Semt</span>
+                  <input type="text" id="briefDistrictInput" placeholder="Örn: İstanbul, Kadıköy / Moda veya İzmir, Alsancak..." />
+                </label>
+                <label class="field">
+                  <span>Kaç Workshop Yapacaksınız?</span>
+                  <select id="runWorkshopCount">
+                    <option value="1">1 Workshop + Instagram Paketi</option>
+                    <option value="2" selected>2 Workshop + Instagram Paketi</option>
+                    <option value="3">3 Workshop + Instagram Paketi</option>
+                    <option value="4">4 Workshop + Instagram Paketi</option>
+                  </select>
+                </label>
+              </div>
+              <label class="field">
+                <span>Aklınızdaki Fikir / Proje Brief'i</span>
+                <textarea id="customFocusInput" rows="4" placeholder="Örn: Bu hafta 2 workshop yapacağım: biri el yapımı seramik kupa boyama, diğeri arkadaşlarla gelinen mum dökümü akşamı olsun. Fikirlerimi geliştir, farklı dokunuşlar öner, çevredeki mekanlara göre fiyatı belirle ve Instagram görsellerini çıkar..."></textarea>
+              </label>
+              <label class="field checkbox-field">
+                <input type="checkbox" id="runStoryVisuals" checked />
+                <span>Her workshop için 9:16 Instagram Story görseli de üret</span>
+              </label>
+              <div class="run-actions">
+                <button class="btn btn-primary btn-lg" id="launchBriefBtn">✦ Antigravity Ekibini Başlat (API'siz)</button>
+              </div>
+              <div class="info-box hidden" id="fallbackCommandBox">
+                <small>Doğrudan bağlantı şu an kapalı — brief kaydedildi! Antigravity sohbetine şu satırı yapıştırın:</small>
+                <strong class="mono" id="fallbackCommandText" style="display:block; margin-top:4px;"></strong>
+              </div>
+            </div>
+
+            <!-- Live Progress -->
+            <div class="live-progress-box hidden" id="liveProgressBox">
+              <div class="progress-head">
+                <strong id="liveProgressTitle">Antigravity ekibi çalışıyor...</strong>
+                <span class="mono" id="liveProgressPct">0%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="liveProgressFill" style="width: 0%"></div>
+              </div>
+              <div class="log-console" id="liveLogConsole"></div>
+            </div>
+          </div>
+
+          <!-- 5-Agent Roster -->
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Antigravity 5 Uzmanlı Ekibiniz</h2>
+                <p class="muted">Harici API anahtarı olmadan, doğrudan Antigravity üzerinde çalışan 5 aşamalı akış.</p>
+              </div>
+            </div>
+            <div class="agent-roster" id="agentRoster">
+              <div class="agent-card" data-stage="trend_radar">
+                <div class="agent-num">01</div>
+                <div class="agent-info">
+                  <strong>Bölge &amp; Pazar Araştırmacısı</strong>
+                  <p>Bulunduğunuz semtteki kafe ve sanat atölyelerini, trend konseptleri ve gerçek bilet fiyatlarını tarar.</p>
+                </div>
+                <span class="agent-state">Hazır</span>
+              </div>
+              <div class="agent-card" data-stage="workshop_curator">
+                <div class="agent-num">02</div>
+                <div class="agent-info">
+                  <strong>Proje Geliştirici &amp; Fiyat Stratejisti</strong>
+                  <p>Ham fikrinizi yaratıcı dokunuşlarla geliştirir; bölge ortalamasına göre kişi başı &amp; ikili fiyat çıkarır.</p>
+                </div>
+                <span class="agent-state">Hazır</span>
+              </div>
+              <div class="agent-card" data-stage="workshop_guide">
+                <div class="agent-num">03</div>
+                <div class="agent-info">
+                  <strong>Atölye Teknik Eğitmeni &amp; Malzeme Uzmanı</strong>
+                  <p>Kişi başı malzeme listesini, her malzemenin nasıl kullanılacağını, adım adım yapım aşamalarını ve sık yapılan hataları yazar.</p>
+                </div>
+                <span class="agent-state">Hazır</span>
+              </div>
+              <div class="agent-card" data-stage="instagram_strategist">
+                <div class="agent-num">04</div>
+                <div class="agent-info">
+                  <strong>Instagram İçerik Stratejisti</strong>
+                  <p>Editoryal Türkçe post metni, 4 slayt Carousel, 3 kare etkileşimli Story, Reels senaryosu ve hashtag yazar.</p>
+                </div>
+                <span class="agent-state">Hazır</span>
+              </div>
+              <div class="agent-card" data-stage="visual_designer">
+                <div class="agent-num">05</div>
+                <div class="agent-info">
+                  <strong>Görsel Yönetmen (Nano Banana)</strong>
+                  <p>Mongel renk paleti ve logolarıyla Instagram Feed ve 9:16 Story görsellerini üretip HTML + ZIP pakete ekler.</p>
+                </div>
+                <span class="agent-state">Hazır</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="latestRunSummaryCard">
+          <div class="card-head">
+            <div>
+              <h2>Son Üretim Özeti</h2>
+              <p class="muted" id="latestRunMeta">Henüz bir üretim yapılmadı.</p>
+            </div>
+            <button class="btn btn-secondary hidden" id="goToQueueFromSummary">Onay Kuyruğuna Git →</button>
+          </div>
+          <div id="latestRunBody" class="empty-inline">
+            Brief gönderdiğinizde bölge analizi, fiyat özeti ve hazırlanan atölyeler burada görünecek.
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 2: APPROVAL QUEUE -->
+      <section class="view" id="view-queue">
+        <div class="filter-bar">
+          <div class="filter-pills" id="statusFilterPills">
+            <button class="filter-pill active" data-status="all">Tümü</button>
+            <button class="filter-pill" data-status="pending_review">Onay Bekliyor</button>
+            <button class="filter-pill" data-status="approved">Onaylandı</button>
+            <button class="filter-pill" data-status="revision_requested">Revizyon</button>
+            <button class="filter-pill" data-status="published">Yayınlandı</button>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-secondary btn-sm" id="refreshQueueBtn">Yenile</button>
+            <button class="btn btn-danger btn-sm" id="clearFilteredQueueBtn">Bu Sekmeyi Temizle</button>
+            <button class="btn btn-danger btn-sm" id="clearAllQueueBtn">Tüm Kuyruğu Sil</button>
+          </div>
+        </div>
+
+        <div class="queue-layout">
+          <div class="package-list" id="packageList"></div>
+          <div class="package-inspector" id="packageInspector">
+            <div class="empty-state">
+              <div class="empty-icon">◫</div>
+              <h3>İncelemek için bir workshop paketi seçin</h3>
+              <p>Onay kuyruğunuz boşsa Atölye Brief ekranından ilk projenizi başlatabilirsiniz.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 2.5: MONTHLY CALENDAR & CAFE QR POSTER BUILDER -->
+      <section class="view" id="view-calendar">
+        <div class="two-col-grid">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Aylık Atölye Takvimi &amp; Kafe QR Afişi Oluşturucu</h2>
+                <p class="muted">Seçtiğiniz atölyeleri tek tıkla hem 4:5 Instagram Takvim gönderisine hem de kafe kasasına koyulacak QR kodlu A4 baskı afişine birleştirin.</p>
+              </div>
+            </div>
+            <div class="form-stack">
+              <label class="field">
+                <span>Takvim Başlığı</span>
+                <input type="text" id="calTitleInput" value="Mongel Atölye Takvimi" />
+              </label>
+              <label class="field">
+                <span>Alt Başlık</span>
+                <input type="text" id="calSubtitleInput" value="Kahveni yudumlarken kendi ellerinle üretmeye var mısın?" />
+              </label>
+              <div class="form-row">
+                <label class="field">
+                  <span>Mongel Logosu</span>
+                  <select id="calLogoSelect">
+                    <option value="">Otomatik Seç (Aktif Ana Logo)</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>QR Kayıt Linki (Boşsa Instagram açılır)</span>
+                  <input type="text" id="calBookingUrlInput" placeholder="https://instagram.com/mongel veya WhatsApp linki" />
+                </label>
+              </div>
+              <div>
+                <div style="font-size:0.85rem; font-weight:600; margin-bottom:8px;">Takvime Eklenecek Atölyeleri Seçin (1–6 adet)</div>
+                <div id="calPackageChecklist" class="cal-checklist"></div>
+              </div>
+              <button class="btn btn-primary btn-lg" id="btnGenerateCalendar">✦ Aylık Instagram + A4 QR Takvim Afişlerini Üret</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Üretilen Takvim Afişleri</h2>
+                <p class="muted">Hem Instagram'a yükleyebilir hem de A4 çıktısını alıp kafe kasasına koyabilirsiniz.</p>
+              </div>
+            </div>
+            <div id="calPreviewOutput" class="empty-state">
+              <div class="empty-icon">◷</div>
+              <h3>Takvim afişleri burada görünecek</h3>
+              <p>Soldan atölyelerinizi seçip üret butonuna bastığınızda 4:5 Instagram ve A4 QR baskı PNG'leri saniyeler içinde hazırlanır.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: BRAND ASSETS & INSPIRATION STUDIO -->
+      <section class="view" id="view-assets">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>Asset Yükleyici &amp; Otomatik Dönüştürücü (`assets/`)</h2>
+              <p class="muted">Mongel kanatlı maymun vektör logolarınızı (20'sini birden seçebilirsiniz) veya dışarıdan bulduğunuz ilham görsellerini sürükleyip bırakın. Sistem SVG, PDF, AI, PNG, JPG, WEBP, GIF, BMP, TIFF, ICO formatlarını otomatik yüksek çözünürlüklü PNG'ye çevirir, renk paletini çıkarır ve ajanların kullanımına sunar.</p>
+            </div>
+          </div>
+
+          <div class="form-stack">
+            <div class="form-row">
+              <label class="field">
+                <span>Asset Türü</span>
+                <select id="assetCategorySelect">
+                  <option value="logo" selected>Logo / Maskot (Mongel Vektör / PNG)</option>
+                  <option value="inspiration">İlham &amp; Fikir Görseli (Başka yerden beğendiğim görsel)</option>
+                  <option value="poster_ref">Afiş / Tipografi Stili Referansı</option>
+                  <option value="cafe_photo">Kafe / Mekan Fotoğrafı</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Kısa Not (Opsiyonel)</span>
+                <input type="text" id="assetNoteInput" placeholder="Örn: Kanatlı maymun kahve tutan logo veya Pinterest seramik afiş ilhamı..." />
+              </label>
+            </div>
+
+            <div class="field">
+              <span>Mongel Tema / Maskot Etiketleri (Otomatik Eşleştirme İçin Seçin)</span>
+              <div class="tag-picker" id="uploadMoodTagPicker">
+                <button type="button" class="tag-chip" data-tag="Ana Logo">Ana Logo</button>
+                <button type="button" class="tag-chip" data-tag="Seramik & Kil">Seramik &amp; Kil</button>
+                <button type="button" class="tag-chip" data-tag="Kahve & Matcha">Kahve &amp; Matcha</button>
+                <button type="button" class="tag-chip" data-tag="Mum & Huzur">Mum &amp; Huzur</button>
+                <button type="button" class="tag-chip" data-tag="Resim & Linol">Resim &amp; Linol</button>
+                <button type="button" class="tag-chip" data-tag="Kolaj & Zine">Kolaj &amp; Zine</button>
+                <button type="button" class="tag-chip" data-tag="Gece & Sosyal">Gece &amp; Sosyal</button>
+              </div>
+            </div>
+
+            <label class="checkbox-field">
+              <input type="checkbox" id="assetRemoveWhiteBg" />
+              <span>Beyaz arka planı otomatik şeffaf yap (beyaz zeminli JPG/PNG logolar için)</span>
+            </label>
+
+            <div class="dropzone" id="assetDropzone">
+              <input type="file" id="assetFileInput" multiple accept=".svg,.pdf,.ai,.eps,.png,.jpg,.jpeg,.jfif,.webp,.bmp,.gif,.tif,.tiff,.ico,.tga,.avif,.heic,.heif,image/*,application/pdf" hidden />
+              <div class="dropzone-icon">❖</div>
+              <strong>Dosyaları buraya sürükleyip bırakın veya tıklayıp seçin</strong>
+              <p class="muted">Çoklu yükleme desteklenir • SVG, AI, PDF, PNG, JPG, WEBP, GIF, BMP, TIFF, ICO • Orijinaller `assets/originals/`, dönüştürülenler `assets/ready/` klasöründe saklanır.</p>
+              <button type="button" class="btn btn-primary btn-sm" id="assetPickBtn">Dosya Seç (Toplu Yükle)</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills" id="assetFilterPills">
+            <button class="filter-pill active" data-cat="all">Tümü</button>
+            <button class="filter-pill" data-cat="logo">Logolar (Mongel)</button>
+            <button class="filter-pill" data-cat="inspiration">İlham &amp; Fikir</button>
+            <button class="filter-pill" data-cat="poster_ref">Afiş Stilleri</button>
+            <button class="filter-pill" data-cat="cafe_photo">Mekan Foto</button>
+          </div>
+          <button class="btn btn-secondary btn-sm" id="refreshAssetsBtn">Yenile</button>
+        </div>
+
+        <div class="assets-grid" id="assetsGrid"></div>
+      </section>
+
+      <!-- VIEW 4: TRENDS / MARKET ANALYSIS -->
+      <section class="view" id="view-trends">
+        <div id="trendsContainer" class="trends-stack"></div>
+      </section>
+
+      <!-- VIEW 4: CAFE PROFILE & OPTIONAL NANO BANANA API -->
+      <section class="view" id="view-settings">
+        <form id="settingsForm" class="settings-grid">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Kafe Marka Profili</h2>
+                <p class="muted">Antigravity ve Nano Banana tüm bölge araştırmalarını, fiyatları ve görselleri bu kimliğe göre üretir.</p>
+              </div>
+            </div>
+            <div class="form-stack">
+              <div class="form-row">
+                <label class="field">
+                  <span>Kafe Adı</span>
+                  <input type="text" name="cafe_name" required />
+                </label>
+                <label class="field">
+                  <span>Instagram Kullanıcı Adı</span>
+                  <input type="text" name="instagram_handle" placeholder="@mongelcoffee" />
+                </label>
+              </div>
+              <div class="form-row">
+                <label class="field">
+                  <span>Varsayılan Şehir / Semt</span>
+                  <input type="text" name="city_district" />
+                </label>
+                <label class="field">
+                  <span>Kayıt / QR Linki (Instagram, WhatsApp veya Biletino)</span>
+                  <input type="text" name="booking_url" placeholder="https://instagram.com/mongelcoffee" />
+                </label>
+              </div>
+              <label class="field">
+                <span>Referans Fiyat Bandı (Opsiyonel)</span>
+                <input type="text" name="price_band_try" />
+              </label>
+              <label class="field">
+                <span>Marka Dili &amp; Tonu</span>
+                <textarea name="brand_tone" rows="2"></textarea>
+              </label>
+              <label class="field">
+                <span>Görsel Renk Paleti &amp; Atmosfer</span>
+                <textarea name="brand_palette" rows="2"></textarea>
+              </label>
+              <label class="field">
+                <span>Hedef Kitle</span>
+                <textarea name="target_audience" rows="2"></textarea>
+              </label>
+              <label class="field">
+                <span>Favori Sanat &amp; Tasarım Kategorileri (Her satıra bir kategori)</span>
+                <textarea name="workshop_categories" rows="5"></textarea>
+              </label>
+              <div>
+                <button type="submit" class="btn btn-primary btn-lg">Profil &amp; API Ayarlarını Kaydet</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h2>Nano Banana API Görsel Motoru (Opsiyonel)</h2>
+                <p class="muted">Gemini API anahtarınızı eklediğinizde Mongel maskot PNG'lerinizi referans vererek doğrudan Nano Banana üzerinden 4:5 Feed ve 9:16 Story görselleri üretebilirsiniz. Kota dolarsa otomatik alt sürüme geçer.</p>
+              </div>
+            </div>
+            <div class="form-stack">
+              <div class="api-key-status" id="apiKeyStatusBox">Kontrol ediliyor...</div>
+              <label class="field">
+                <span>Gemini API Anahtarı (Değiştirmek istemiyorsanız boş bırakın)</span>
+                <input type="password" name="gemini_api_key" id="geminiApiKeyInput" placeholder="AIza..." autocomplete="off" />
+              </label>
+              <div class="form-row">
+                <label class="field">
+                  <span>Birincil Nano Banana Modeli</span>
+                  <select name="image_model">
+                    <option value="gemini-nano-banana-2.1">Nano Banana 2.1 (Önerilen • Hızlı &amp; Net)</option>
+                    <option value="gemini-nano-banana-3">Nano Banana 3 (Stüdyo Hassasiyeti • Paid)</option>
+                    <option value="gemini-3.1-flash-lite-image">Nano Banana 2 Lite (Ultra Hızlı Alt Sürüm)</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Görsel Çözünürlüğü</span>
+                  <select name="image_size">
+                    <option value="1K">1K (Hızlı)</option>
+                    <option value="2K">2K (Instagram Keskin Kalite)</option>
+                  </select>
+                </label>
+              </div>
+              <div class="info-box">
+                <small>Otomatik Alt Sürüm Zinciri</small>
+                <strong>Nano Banana 3 → Nano Banana 2.1 → Nano Banana 2 Lite → Kotasız Mongel Maskot Afişi</strong>
+              </div>
+              <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button type="submit" class="btn btn-primary btn-sm">Anahtarı &amp; Modeli Kaydet</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="clearApiKeyBtn">Kayıtlı Anahtarı Temizle</button>
+              </div>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

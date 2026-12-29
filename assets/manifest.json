@@ -1,0 +1,439 @@
+[
+  {
+    "name": "Mongel Coffee Ana Logo",
+    "category": "logo",
+    "original_filename": "logo vektorel.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/logo_vektorel_f09e068858.pdf",
+    "ready_rel": "assets/ready/logo_logo_vektorel_f09e068858.png",
+    "ready_url": "/media/assets/logo_logo_vektorel_f09e068858.png",
+    "width": 577,
+    "height": 720,
+    "palette": [
+      "#F0F0F0",
+      "#181818",
+      "#D8D8D8",
+      "#787878"
+    ],
+    "mood_tags": [
+      "Ana Logo"
+    ],
+    "user_notes": "Resmi MONGEL COFFEE — SAVORED WITH SOUL vektörel ana logosu.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Coffee Marka Rehberi (Branding Taslak)",
+    "category": "poster_ref",
+    "original_filename": "mongel branding taslak.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/mongel_branding_taslak_306f6cde78.pdf",
+    "ready_rel": "assets/ready/logo_mongel_branding_taslak_306f6cde78.png",
+    "ready_url": "/media/assets/logo_mongel_branding_taslak_306f6cde78.png",
+    "width": 870,
+    "height": 1200,
+    "palette": [
+      "#300030",
+      "#F0F0F0",
+      "#A8C0D8",
+      "#F0F0D8"
+    ],
+    "mood_tags": [
+      "Ana Logo"
+    ],
+    "user_notes": "Resmi renk paleti (#C9D9F1, #20284C, #FCFCEF, #3D1534), Gotham + Ink Free tipografi ve pattern rehberi.",
+    "ai_idea_notes": "• Resmi Marka Adı & Slogan: MONGEL COFFEE — SAVORED WITH SOUL\n• Resmi 4 Renk Paleti: #FCFCEF (Krem/Ivory zemin), #20284C (Gece Laciverti ana metin & logo), #C9D9F1 (Melek Mavisi yumuşak vurgu & pattern), #3D1534 (Derin Mürdüm premium kontrast kartlar)\n• Tipografi: Ana başlıklar temiz geometrik kalın sans (Gotham Bold), alt başlık/vurgu el yazısı (Ink Free)\n• Afiş & Carousel Kuralı: Koyu #20284C veya #3D1534 zeminlerde krem/beyaz çizgili Mongel ikonu, açık #FCFCEF veya #C9D9F1 zeminlerde lacivert #20284C Mongel ana logosu ve maskotları kullanılır.",
+    "is_active": true
+  },
+  {
+    "name": "Mongel 16'lı Maskot Sayfası (Kaynak)",
+    "category": "inspiration",
+    "original_filename": "moskot emotion sheet full.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_moskot_emotion_sheet_full_2741e30efc.png",
+    "ready_url": "/media/assets/logo_moskot_emotion_sheet_full_2741e30efc.png",
+    "width": 876,
+    "height": 817,
+    "palette": [
+      "#000018",
+      "#000000",
+      "#181830",
+      "#181818"
+    ],
+    "mood_tags": [],
+    "user_notes": "16 ayrı kanatlı maymun maskot pozu bu sayfadan tek tek kesilip Logo kategorisine eklendi.",
+    "ai_idea_notes": "",
+    "is_active": false
+  },
+  {
+    "name": "Mongel Kahveyle Zıplayan",
+    "category": "logo",
+    "original_filename": "mongel_maskot_01.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_01.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_01.png",
+    "width": 761,
+    "height": 557,
+    "palette": [
+      "#181830",
+      "#183048",
+      "#183030",
+      "#181848"
+    ],
+    "mood_tags": [
+      "Kahve & Matcha",
+      "Gece & Sosyal",
+      "Seramik & Kil"
+    ],
+    "user_notes": "Neşeli, enerjik kahve kupasıyla zıplayan kanatlı Mongel — hareketli atölye ve duyurular için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Huzurlu Kahve (İkon)",
+    "category": "logo",
+    "original_filename": "mongel_maskot_02.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_02.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_02.png",
+    "width": 689,
+    "height": 651,
+    "palette": [
+      "#181830",
+      "#183048",
+      "#183030",
+      "#484848"
+    ],
+    "mood_tags": [
+      "Ana Logo",
+      "Kahve & Matcha",
+      "Seramik & Kil"
+    ],
+    "user_notes": "Halesi ve sıcak gülümsemesiyle kahve tutan klasik Mongel ikonu.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Şaşkın & Heyecanlı",
+    "category": "logo",
+    "original_filename": "mongel_maskot_03.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_03.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_03.png",
+    "width": 683,
+    "height": 596,
+    "palette": [
+      "#181830",
+      "#183048",
+      "#183030",
+      "#181848"
+    ],
+    "mood_tags": [
+      "Gece & Sosyal",
+      "Resim & Linol"
+    ],
+    "user_notes": "Şaşkın ve komik ifadeli kahveli Mongel — dikkat çekici kanca (hook) ve hikaye görselleri için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Kahvesiz Uykulu",
+    "category": "logo",
+    "original_filename": "mongel_maskot_04.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_04.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_04.png",
+    "width": 586,
+    "height": 649,
+    "palette": [
+      "#181830",
+      "#183048",
+      "#183030",
+      "#181848"
+    ],
+    "mood_tags": [
+      "Kahve & Matcha",
+      "Mum & Huzur"
+    ],
+    "user_notes": "Sabah kahvesini bekleyen uykulu Mongel — sabah atölyeleri ve mizahi Reels açılışları için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Bulutta Meditasyon",
+    "category": "logo",
+    "original_filename": "mongel_maskot_05.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_05.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_05.png",
+    "width": 523,
+    "height": 554,
+    "palette": [
+      "#000000",
+      "#303030",
+      "#183030",
+      "#181818"
+    ],
+    "mood_tags": [
+      "Mum & Huzur",
+      "Kolaj & Zine"
+    ],
+    "user_notes": "Bulut üstünde bağdaş kurup kahve yudumlayan zen Mongel — mum, aromaterapi ve yavaş sanat atölyeleri için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Dev Kupaya Yaslanan",
+    "category": "logo",
+    "original_filename": "mongel_maskot_06.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_06.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_06.png",
+    "width": 814,
+    "height": 600,
+    "palette": [
+      "#000000",
+      "#181830"
+    ],
+    "mood_tags": [
+      "Seramik & Kil",
+      "Kahve & Matcha"
+    ],
+    "user_notes": "Büyük seramik kupaya yaslanan havalı Mongel — seramik kupa ve kahve atölyeleri için birebir.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Dev Kahveye Sarılan",
+    "category": "logo",
+    "original_filename": "mongel_maskot_07.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_07.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_07.png",
+    "width": 772,
+    "height": 582,
+    "palette": [
+      "#000000"
+    ],
+    "mood_tags": [
+      "Seramik & Kil",
+      "Kahve & Matcha"
+    ],
+    "user_notes": "Dev kahve fincanının arkasından gülümseyen Mongel — kupa şekillendirme ve kafe eşleşmeleri için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Bulutta Keyif",
+    "category": "logo",
+    "original_filename": "mongel_maskot_08.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_08.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_08.png",
+    "width": 699,
+    "height": 609,
+    "palette": [
+      "#000000",
+      "#303030",
+      "#000018",
+      "#181818"
+    ],
+    "mood_tags": [
+      "Mum & Huzur",
+      "Kolaj & Zine"
+    ],
+    "user_notes": "Bulut üzerinde uzanıp kahve keyfi yapan rahat Mongel — hafta sonu dinlenme ve kolaj/zine geceleri için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Bulutta Burger",
+    "category": "logo",
+    "original_filename": "mongel_maskot_09.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_09.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_09.png",
+    "width": 530,
+    "height": 561,
+    "palette": [
+      "#000018",
+      "#000000",
+      "#303030",
+      "#183030"
+    ],
+    "mood_tags": [
+      "Gece & Sosyal"
+    ],
+    "user_notes": "Bulut üzerinde burger keyfi yapan mutlu Mongel — sosyal buluşma ve ikramlı akşam etkinlikleri için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Bulutta Pizza",
+    "category": "logo",
+    "original_filename": "mongel_maskot_10.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_10.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_10.png",
+    "width": 556,
+    "height": 525,
+    "palette": [
+      "#000018",
+      "#000000",
+      "#303030",
+      "#181818"
+    ],
+    "mood_tags": [
+      "Gece & Sosyal",
+      "Resim & Linol"
+    ],
+    "user_notes": "Bulut üzerinde pizza yiyen neşeli Mongel — arkadaş grubu ve gece atölyeleri için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Patates Keyfi",
+    "category": "logo",
+    "original_filename": "mongel_maskot_11.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_11.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_11.png",
+    "width": 696,
+    "height": 606,
+    "palette": [
+      "#000018",
+      "#000000",
+      "#303030",
+      "#181818"
+    ],
+    "mood_tags": [
+      "Gece & Sosyal"
+    ],
+    "user_notes": "Bulut üzerinde atıştırmalık keyfi yapan gülümseyen Mongel — rahat sosyal kafe etkinlikleri için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Taco Keyfi",
+    "category": "logo",
+    "original_filename": "mongel_maskot_12.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_12.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_12.png",
+    "width": 695,
+    "height": 524,
+    "palette": [
+      "#000018",
+      "#000000"
+    ],
+    "mood_tags": [
+      "Gece & Sosyal"
+    ],
+    "user_notes": "Taco tutan neşeli kanatlı Mongel — renkli ve eğlenceli etkinlik duyuruları için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Buzlu İçecek Zen",
+    "category": "logo",
+    "original_filename": "mongel_maskot_13.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_13.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_13.png",
+    "width": 533,
+    "height": 564,
+    "palette": [
+      "#000018"
+    ],
+    "mood_tags": [
+      "Kahve & Matcha",
+      "Mum & Huzur"
+    ],
+    "user_notes": "Bulutta soğuk içecek tutan sakin Mongel — yaz/bahar ve iced matcha/cold brew atölyeleri için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Dev Buzlu Kahve",
+    "category": "logo",
+    "original_filename": "mongel_maskot_14.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_14.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_14.png",
+    "width": 640,
+    "height": 602,
+    "palette": [
+      "#000018",
+      "#303030",
+      "#001818"
+    ],
+    "mood_tags": [
+      "Kahve & Matcha",
+      "Resim & Linol"
+    ],
+    "user_notes": "Dev buzlu kahveden pipetle içen oyuncu Mongel — enerjik linol baskı ve soğuk kahve atölyeleri için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Soğuk Kahve Keyfi",
+    "category": "logo",
+    "original_filename": "mongel_maskot_15.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_15.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_15.png",
+    "width": 614,
+    "height": 536,
+    "palette": [
+      "#000018",
+      "#303030",
+      "#181818",
+      "#181830"
+    ],
+    "mood_tags": [
+      "Kahve & Matcha",
+      "Kolaj & Zine"
+    ],
+    "user_notes": "Bulutta uzanıp buzlu kahve içen rahat Mongel — öğleden sonra sanat buluşmaları için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  },
+  {
+    "name": "Mongel Tropik Kase",
+    "category": "logo",
+    "original_filename": "mongel_maskot_16.pdf",
+    "original_ext": ".pdf",
+    "original_rel": "assets/originals/moskot_emotion_sheet_full_2741e30efc.pdf",
+    "ready_rel": "assets/ready/logo_mongel_maskot_16.png",
+    "ready_url": "/media/assets/logo_mongel_maskot_16.png",
+    "width": 699,
+    "height": 528,
+    "palette": [
+      "#000018",
+      "#303030"
+    ],
+    "mood_tags": [
+      "Gece & Sosyal",
+      "Mum & Huzur"
+    ],
+    "user_notes": "Tropik kase/kokteyl tutan mutlu Mongel — mevsimsel özel etkinlik ve sosyal akşamlar için.",
+    "ai_idea_notes": "",
+    "is_active": true
+  }
+]

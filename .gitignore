@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/*.db
+data/generated_images/*
+!data/generated_images/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+.pytest_cache/
